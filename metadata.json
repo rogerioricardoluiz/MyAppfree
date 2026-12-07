@@ -1,0 +1,6 @@
+{
+  "name": "MyAppfree",
+  "description": "Plataforma online para criar aplicativos Android a partir de sites e projetos web com geração automatizada de arquivos APK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
